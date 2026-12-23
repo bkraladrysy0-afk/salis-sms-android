@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">سلس SMS</string>
+    <string name="tab_conversations">المحادثات</string>
+    <string name="tab_contacts">جهات الاتصال</string>
+    <string name="title_messages">الرسائل</string>
+    <string name="title_contacts">جهات الاتصال</string>
+    <string name="title_settings">الإعدادات</string>
+    <string name="title_vault">الصندوق الآمن</string>
+    <string name="title_automation">الأتمتة والتحويل</string>
+    <string name="title_spam_rules">حظر الكلمات والروابط</string>
+    <string name="title_templates">الردود السريعة والقوالب</string>
+    <string name="title_scheduled">الرسائل المجدولة</string>
+    <string name="title_backup">النسخ الاحتياطي المحلي</string>
+    <string name="category_all">الكل</string>
+    <string name="category_personal">شخصي</string>
+    <string name="category_otp">رموز OTP</string>
+    <string name="category_banking">إشعارات وبنوك</string>
+    <string name="category_spam">مزعج</string>
+    <string name="action_copy_otp">نسخ الرمز</string>
+    <string name="action_copied">تم النسخ</string>
+    <string name="action_call">اتصال</string>
+    <string name="action_pin">تثبيت</string>
+    <string name="action_unpin">إلغاء التثبيت</string>
+    <string name="action_archive">أرشفة</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_hide_vault">إخفاء</string>
+    <string name="action_reply">رد</string>
+    <string name="action_mark_read">تعليم كمقروء</string>
+    <string name="action_schedule">جدولة الإرسال</string>
+    <string name="action_set_default_sms">تعيين كتطبيق افتراضي</string>
+    <string name="notification_channel_sms">الرسائل الواردة</string>
+    <string name="notification_channel_otp">رموز التحقق (OTP)</string>
+</resources>

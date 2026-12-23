@@ -1,0 +1,6 @@
+{
+  "name": "سلس SMS",
+  "description": "تطبيق رسائل نصية أصلي لنظام أندرويد بروح واجهة Samsung One UI مع دعم العربية RTL والوضع الليلي AMOLED وإدارة رموز OTP والشريحتين والأتمتة والصندوق الآمن.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
